@@ -1,0 +1,11 @@
+---
+layout: post
+title:  "Private journal of dreams"
+date:   2027-05-08
+category: "events"
+pieces: /works/private-journal-of-dreams
+performers: "Ensemble Collettivo_21"
+presenter:   "Milano Musica"
+venue:      "Fabbrica del Vapore, Milano (Italy)"
+event_link: "https://www.milanomusica.org/festival/programma/fabbrica-del-vapore-8-maggio-2027-ore-20/"
+---
